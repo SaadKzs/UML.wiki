@@ -1,1 +1,1 @@
-[Code PYTHON](https://github.com/SaadKzs/UML) des differents diagrammes 
+[Code python](https://github.com/SaadKzs/UML) des differents diagrammes 
